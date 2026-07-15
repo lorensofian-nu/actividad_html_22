@@ -1,59 +1,213 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
-    <title> PAGINA WEB </title>
+    <title>Sofi | Generative AI Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <nav class="navbar">
-        <a class="logo" href="#inicio">MI PORTAFOLIO</a>
-        <div class="nav-links">
-            <a href="#inicio">Inicio</a>
-            <a href="galeria.html">galeria</a>
 
-          
-        </div>
-    </nav>
-    <header id="inicio" class="hero">
-        <div class="hero-content">
-            <p class="eyebrow">Sesion 6 CSS</p>
-            <h1>Aprende maquetacion web con CSS</h1>
-            <p>
-                Practica unidades relativas, display, position y Flexbox construyendo
-                una pagina moderna y facil de entender.
-            </p>
-            <a class="button" href="#habilidades">Ver habilidades</a>
-        </div>
+    <canvas id="starfield"></canvas>
+
+    <div class="nebula nebula-lila"></div>
+    <div class="nebula nebula-azul"></div>
+
+    <header>
+        <a href="#inicio" class="logo">BY SOFIII</a>
+        <nav>
+            <div class="nav-item">
+                <div class="mini-planeta planeta-anillo"></div>
+                <a href="#sobre-mi">SOBRE MÍ</a>
+            </div>
+            
+            <div class="nav-item">
+                <div class="mini-planeta planeta-luna">
+                    <div class="mini-luna"></div>
+                </div>
+                <a href="#proyectos">PROYECTOS</a>
+            </div>
+            
+            <div class="nav-item">
+                <div class="mini-planeta planeta-brillo"></div>
+                <a href="#contacto">CONTACTO</a>
+            </div>
+        </nav>
     </header>
 
-        </section>
-        <section id="perfil" class="profile-row">
-            <img src="assets/avatarrr.jpeg" alt="Avatar del estudiante">
-            <div>
-                <h2 class="nombree"> Loren Sofia Nuñez Carvajal </h2>
+    <section id="inicio">
+        <span class="hero-subtitulo">Generative AI Specialist</span>
+        <h1 class="hero-titulo">CREANDO EL FUTURO<br>DE LA INTELIGENCIA</h1>
+        <p class="hero-descripcion">
+            Desarrollo de agentes, fine-tuning de modelos de lenguaje y arquitecturas RAG avanzados con un enfoque estético, cósmico y altamente funcional.
+        </p>
+        <a href="#proyectos" class="btn-galactico">Explorar Órbita</a>
+    </section>
+
+    <section id="sobre-mi">
+        <h2 class="titulo-seccion">SOBRE MÍ</h2>
+        <div class="sobre-mi-grid">
+            <div class="sobre-mi-texto">
                 <p>
-                    Estoy aprendiendo a construir interfaces web usando CSS moderno,
-                    unidades relativas y maquetacion flexible.
+                    ¡Hola! Soy <strong>Sofi</strong>. Me apasiona cerrar la brecha entre el código complejo de la inteligencia artificial y las interfaces intuitivas del usuario. Mi enfoque está en la <strong>IA Generativa</strong>, creando soluciones que no solo sean potentes y lógicas, sino también bellas.
                 </p>
+                <p>
+                    Me dedico a entrenar modelos, diseñar flujos eficientes de prompt engineering e implementar sistemas autónomos capaces de razonar y resolver problemas complejos.
+                </p>
+                <div class="skills-container">
+                    <span class="skill-badge">LLMs (GPT, Llama, Claude)</span>
+                    <span class="skill-badge">LangChain / LlamaIndex</span>
+                    <span class="skill-badge">Prompt Engineering</span>
+                    <span class="skill-badge">RAG Architectures</span>
+                    <span class="skill-badge">Python & JS</span>
+                    <span class="skill-badge">Fine-Tuning</span>
+                </div>
             </div>
-        </section>
-        <section class="tags">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>Flexbox</span>
-            <span>Responsive</span>
-            <span>Maquetacion</span>
-        </section>
-      
-    </main>
+            <div class="sobre-mi-visual">
+                <div class="sistema-solar">
+                    <div class="orbita orbita-externa">
+                        <div class="planeta planeta-lila"></div>
+                    </div>
+                    <div class="orbita orbita-interna">
+                        <div class="planeta planeta-azul"></div>
+                    </div>
+                    <div class="sol-central"></div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <footer class="footer">
-        <p>Proyecto de clase - Sesion 6 CSS: Unidades, Maquetacion y Flexbox.</p>
+    <
+            <section id="proyectos">
+                <h2 class="titulo-seccion">Proyectos Estelares</h2>
+                
+                <div class="proyectos-grid">
+                    
+                    <!-- TARJETA 1: PROYECTO ANDRÓMEDA -->
+                    <div class="proyecto-card">
+                        <!-- Sistema de planetas de fondo -->
+                        <div class="card-sistema-solar">
+                            <div class="card-orbita card-orbita-1">
+                                <div class="card-planeta card-planeta-lavanda"></div>
+                            </div>
+                            <div class="card-orbita card-orbita-2">
+                                <div class="card-planeta card-planeta-cyan"></div>
+                            </div>
+                        </div>
+            
+                        <!-- Contenido del Proyecto -->
+                        <div class="proyecto-header">
+                            <span class="proyecto-tag">Web App</span>
+                            <span class="proyecto-icono">🪐</span>
+                        </div>
+                        <h3 class="proyecto-titulo">Andromeda Core</h3>
+                        <p class="proyecto-desc">Una interfaz interactiva y ultra fluida para la visualización de órbitas estelares y telemetría espacial en tiempo real.</p>
+                        <div class="proyecto-links">
+                            <a href="#" class="proyecto-link">Ver Código ↗</a>
+                            <a href="#" class="proyecto-link">Demo Live ↗</a>
+                        </div>
+                    </div>
+            
+                    <!-- TARJETA 2: PROYECTO NEBULA -->
+                    <div class="proyecto-card">
+                        <!-- Sistema de planetas de fondo -->
+                        <div class="card-sistema-solar">
+                            <div class="card-orbita card-orbita-1">
+                                <div class="card-planeta card-planeta-lavanda"></div>
+                            </div>
+                            <div class="card-orbita card-orbita-2">
+                                <div class="card-planeta card-planeta-cyan"></div>
+                            </div>
+                        </div>
+            
+                        <!-- Contenido del Proyecto -->
+                        <div class="proyecto-header">
+                            <span class="proyecto-tag">UI / UX Design</span>
+                            <span class="proyecto-icono">☄️</span>
+                        </div>
+                        <h3 class="proyecto-titulo">Nebula System</h3>
+                        <p class="proyecto-desc">Diseño de un sistema de componentes reactivos y un framework CSS inspirado en los gases de las nebulosas y la luz pastel.</p>
+                        <div class="proyecto-links">
+                            <a href="#" class="proyecto-link">Ver Código ↗</a>
+                            <a href="#" class="proyecto-link">Demo Live ↗</a>
+                        </div>
+                    </div>
+            
+                    <!-- TARJETA 3: PROYECTO CENTAURI -->
+                    <div class="proyecto-card">
+                        <!-- Sistema de planetas de fondo -->
+                        <div class="card-sistema-solar">
+                            <div class="card-orbita card-orbita-1">
+                                <div class="card-planeta card-planeta-lavanda"></div>
+                            </div>
+                            <div class="card-orbita card-orbita-2">
+                                <div class="card-planeta card-planeta-cyan"></div>
+                            </div>
+                        </div>
+            
+                        <!-- Contenido del Proyecto -->
+                        <div class="proyecto-header">
+                            <span class="proyecto-tag">Backend</span>
+                            <span class="proyecto-icono">🛰️</span>
+                        </div>
+                        <h3 class="proyecto-titulo">Centauri Engine</h3>
+                        <p class="proyecto-desc">API de alto rendimiento optimizada para procesar paquetes de datos masivos con latencia cercana a cero.</p>
+                        <div class="proyecto-links">
+                            <a href="#" class="proyecto-link">Ver Código ↗</a>
+                            <a href="#" class="proyecto-link">Demo Live ↗</a>
+                        </div>
+                    </div>
+            
+                </div>
+            </section>
+    </section>
+
+    <section id="contacto">
+        <div class="contacto-contenido">
+            
+            <!-- Radar Animado de Fondo -->
+            <div class="radar-container">
+                <div class="radar-onda"></div>
+                <div class="radar-onda"></div>
+                <div class="radar-onda"></div>
+            </div>
+    
+            <!-- Tag de Estado del Servidor -->
+            <div class="contacto-estado">
+                <span class="led-verde"></span>
+                Canal de Transmisión Abierto
+            </div>
+    
+            <h2 class="titulo-seccion" style="margin-bottom: 1.5rem; display: inline-block;">Conectémonos</h2>
+            
+            <p>¿Tienes una idea en mente, un proyecto espacial por construir o simplemente quieres charlar sobre tecnología? Mi canal de comunicación está listo para recibir tu señal.</p>
+            
+            <!-- Botones Estilo Frecuencia de Radio -->
+            <div class="social-links">
+                <a href="https://github.com/tu-usuario" target="_blank" class="social-btn btn-github">
+                    <span class="social-icon">🐙</span>
+                    GitHub
+                </a>
+                <a href="https://linkedin.com/in/tu-usuario" target="_blank" class="social-btn btn-linkedin">
+                    <span class="social-icon">💼</span>
+                    LinkedIn
+                </a>
+                <a href="mailto:tu-correo@gmail.com" class="social-btn btn-email">
+                    <span class="social-icon">✉️</span>
+                    Enviar Correo
+                </a>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Designed and coded with 💜 by Sofiii</p>
     </footer>
-</body>
 
+    <script src="main.js"></script>
+</body>
 </html>
